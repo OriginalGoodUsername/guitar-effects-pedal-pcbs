@@ -488,7 +488,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "test.kicad_pro",
+    "filename": "LPB.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -681,7 +681,7 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "test.kicad_sch",
+        "filename": "LPB.kicad_sch",
         "name": "Root",
         "uuid": "493c5ea6-cb88-4724-bdf0-64bc1635f70a"
       }

@@ -782,7 +782,7 @@
       {
         "filename": "Distortion-01-BMP.kicad_sch",
         "name": "Distortion-01-BMP",
-        "uuid": "00000000-0000-0000-0000-000000000000"
+        "uuid": "4fc2a144-cb64-4779-ab05-1a75fa28a23d"
       }
     ],
     "used_designators": "",
@@ -791,7 +791,7 @@
   "sheets": [
     [
       "4fc2a144-cb64-4779-ab05-1a75fa28a23d",
-      ""
+      "Distortion-01-BMP"
     ]
   ],
   "text_variables": {},
