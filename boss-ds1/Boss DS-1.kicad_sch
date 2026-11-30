@@ -6,6 +6,7 @@
 	(paper "A3")
 	(title_block
 		(title "Boss DS-1")
+		(rev "B")
 		(company "Vraj Patel")
 	)
 	(lib_symbols
@@ -6486,7 +6487,7 @@
 	)
 	(symbol
 		(lib_id "Device:D")
-		(at 303.53 201.93 90)
+		(at 303.53 201.93 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6504,7 +6505,7 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 		(property "Value" "1N4004"
@@ -6515,7 +6516,7 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 		(property "Footprint" "Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal"

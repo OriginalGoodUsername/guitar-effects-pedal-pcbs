@@ -19,3 +19,7 @@ KiCad 3D views of the layouts:
 | Boss DS-1 | Big Muff Pi | EHX LPB-1 |
 | --- | --- | --- |
 | ![Boss DS-1 KiCad 3D view](media/BossDS1_3DView.png) | ![Big Muff Pi KiCad 3D view](media/BMP_3DView.png) | ![EHX LPB-1 KiCad 3D view](media/LBP_3DView.png) |
+
+## Revision
+
+DS-1 rev B: D4 reverse-polarity diode corrected (was reversed in rev A; boards built from rev A must fit D4 with the cathode band toward +9V).
